@@ -1,18 +1,18 @@
-This page illustrates how to contribute to the MediBioticsAI repository.
+This page illustrates how to contribute to the NexusLLM repository.
 
 Please follow the steps listed below.
 
 # 1. Create Issue & Branch
 * From the GitHub repository page, go to the `Projects` tab
-* Select the GitHub Project `MediBioticsAI Project` (or go directly to [MediBioticsAI Project](https://github.com/users/Volscente/projects/5/views/1))
+* Select the GitHub Project `NexusLLM Project` (or go directly to [NexusLLM Project](https://github.com/users/Volscente/projects/11/views/1))
 * Under the `In Progress` column, select `Add Item`
 * Give the issue a proper name following the convention `<Feature Name>` (e.g., Develop Linear Regression Model)
 * Click on the new created issue
-* Click on `Convert to an issue` and select the `MediBioticsAI` GitHub repository
+* Click on `Convert to an issue` and select the `NexusLLM` GitHub repository
 * Fill the following fields:
   * Description
     * Feature Description (As a ..., I want do ..., In order to ...)
-    * Changelog (list of changes)
+    * Changelog (list of changes checks)
   * Assignees
   * Labels
   * Milestones (Choose the topic more related to your feature. If not present, contact the repository admin to create a new milestone.)
@@ -46,7 +46,7 @@ def test_general_utils(name: str) -> str:
         message: String sentence to display
     """
 ``` 
-* Include all the necessary **PyTest tests** under the appropriate file in `src.test.<file_name>.py`. If the appropriate `<file_name>.py` does not exist, create a new one following the convention `test_<module_name>.py`. If in doubt, consult the repository admin. Implement the tests as in the following sample code:
+* Include all the necessary **PyTest tests** under the appropriate file in `test.<file_name>.py`. If the appropriate `<file_name>.py` does not exist, create a new one following the convention `test_<module_name>.py`. If in doubt, consult the repository admin. Implement the tests as in the following sample code:
 ```python
 @pytest.mark.parametrize('input_status, expected_output', [
     ('OK', 'Generaul utils dummy function  execution result: OK'),
